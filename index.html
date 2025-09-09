@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Progress Checklist</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #34495e;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+        .checklist {
+            list-style: none;
+            padding: 0;
+        }
+        .checklist li {
+            margin: 10px 0;
+            padding: 8px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .checklist li:hover {
+            background-color: #ecf0f1;
+        }
+        input[type="checkbox"] {
+            margin-right: 10px;
+            transform: scale(1.2);
+        }
+        .sub-item {
+            margin-left: 25px;
+            font-size: 0.95em;
+            color: #555;
+        }
+        .completed {
+            text-decoration: line-through;
+            color: #7f8c8d;
+            background-color: #d5dbdb;
+        }
+    </style>
+    <script>
+        function toggleComplete(checkbox) {
+            const listItem = checkbox.parentElement;
+            if (checkbox.checked) {
+                listItem.classList.add('completed');
+            } else {
+                listItem.classList.remove('completed');
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h1>📚 Competitive Exam Study Checklist</h1>
+        
+        <h2>🔬 Science Subjects</h2>
+        <ul class="checklist">
+            <li><input type="checkbox" onchange="toggleComplete(this)"> Physical Geography - Revise and read once</li>
+            <li><input type="checkbox" onchange="toggleComplete(this)"> Biology - Revise Kingdom plus Animalia</li>
+            <li><input type="checkbox" onchange="toggleComplete(this)"> Chemistry - Finish 2 chapters</li>
+            <li><input type="checkbox" onchange="toggleComplete(this)"> Physics (Quick completion expected)</li>
+        </ul>
+
+        <h2>📖 General Studies</h2>
+        <ul class="checklist">
+            <li><input type="checkbox" onchange="toggleComplete(this)"> 2023 (1) Paper</li>
+            <li><input type="checkbox" onchange="toggleComplete(this)"> Current Affairs - Revise 2 months + 1 hour CDS Journey</li>
+            <li><input type="checkbox" onchange="toggleComplete(this)"> Polity - 3 hours study</li>
+            <li><input type="checkbox" onchange="toggleComplete(this)"> Budget</li>
+        </ul>
+
+        <h2>💰 Economics</h2>
+        <ul class="checklist">
+            <li><input type="checkbox" onchange="toggleComplete(this)"> Balance of Payment</li>
+            <li><input type="checkbox" onchange="toggleComplete(this)"> Foreign Exchange</li>
+            <li><input type="checkbox" onchange="toggleComplete(this)"> Banking</li>
+            <li><input type="checkbox" onchange="toggleComplete(this)"> Revise Whole Economics</li>
+        </ul>
+
+        <h2>🔤 English</h2>
+        <ul class="checklist">
+            <li><input type="checkbox" onchange="toggleComplete(this)"> Vocabulary video - finish</li>
+            <li><input type="checkbox" onchange="toggleComplete(this)"> New video for idioms</li>
+            <li><input type="checkbox" onchange="toggleComplete(this)"> 2023(2) paper</li>
+            <li><input type="checkbox" onchange="toggleComplete(this)"> Revise grammar rules</li>
+            <li><input type="checkbox" onchange="toggleComplete(this)"> Go through previous year questions (PYQs)</li>
+            <li><input type="checkbox" onchange="toggleComplete(this)"> 1 extra Reading Comprehension</li>
+        </ul>
+
+        <div style="margin-top: 30px; text-align: center; color: #7f8c8d; font-style: italic;">
+            Keep going! Every checked item brings you closer to your goal! 🎯
+        </div>
+    </div>
+</body>
+</html>
